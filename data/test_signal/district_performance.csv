@@ -1,0 +1,4 @@
+first_column,district_seq_id,demand_period,mode_type,od_volume,total_distance_km,total_distance_mile,total_travel_time_min,avg_distance_km,avg_distance_mile,avg_travel_time_in_min,zone_vector,geometry
+0,0,am,auto,3400,177795,110500,112164,52.2925,32.5,32.9895,1;2;3;4;,"POLYGON ((0 0,20 15,40 0,20 -10,0 0,))"
+0,0,am,hov,0,0,0,0,0,0,0,1;2;3;4;,"POLYGON ((0 0,20 15,40 0,20 -10,0 0,))"
+0,0,am,truck,0,0,0,0,0,0,0,1;2;3;4;,"POLYGON ((0 0,20 15,40 0,20 -10,0 0,))"
